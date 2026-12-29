@@ -1,0 +1,11 @@
+{
+  "domains": [
+    "monzo.com",
+    "octopus.energy"
+  ],
+  "timeoutMs": 10000,
+  "renderJs": false,
+  "checkDns": true,
+  "includeEvidence": true,
+  "outputMode": "full"
+}

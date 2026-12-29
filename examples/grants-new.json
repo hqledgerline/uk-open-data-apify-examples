@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "find-a-grant",
+    "ukri",
+    "innovate-uk",
+    "eu-funding"
+  ],
+  "mode": "new",
+  "keyword": "",
+  "openOnly": true,
+  "monitorId": "weekly-grants",
+  "maxResults": 100
+}

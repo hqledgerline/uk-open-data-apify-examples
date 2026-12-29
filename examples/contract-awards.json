@@ -1,0 +1,13 @@
+{
+  "sources": [
+    "contracts-finder",
+    "find-a-tender"
+  ],
+  "mode": "search",
+  "stages": [
+    "award"
+  ],
+  "keyword": "",
+  "minValueGbp": 0,
+  "maxResults": 100
+}

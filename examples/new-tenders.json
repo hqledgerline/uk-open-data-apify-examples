@@ -1,0 +1,15 @@
+{
+  "sources": [
+    "contracts-finder",
+    "find-a-tender"
+  ],
+  "mode": "new",
+  "stages": [
+    "planning",
+    "tender"
+  ],
+  "keyword": "",
+  "minValueGbp": 0,
+  "monitorId": "daily-tenders",
+  "maxResults": 200
+}

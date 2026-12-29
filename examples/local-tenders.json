@@ -1,0 +1,14 @@
+{
+  "sources": [
+    "contracts-finder",
+    "find-a-tender"
+  ],
+  "mode": "search",
+  "stages": [
+    "planning",
+    "tender"
+  ],
+  "keyword": "",
+  "minValueGbp": 0,
+  "maxResults": 100
+}

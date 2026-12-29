@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.hqledgerline/ledgerline-public-data",
+  "title": "Ledgerline UK & EU Public Data",
+  "description": "UK tenders, visa sponsors, food hygiene ratings, UK and EU grants, and website tech stacks.",
+  "repository": {
+    "url": "https://github.com/hqledgerline/uk-open-data-apify-examples",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/ledgerlinehq",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com?tools=ledgerlinehq/uk-public-contracts-intel,ledgerlinehq/uk-visa-sponsor-register,ledgerlinehq/uk-food-hygiene-leads,ledgerlinehq/b2b-domain-intel-mcp,ledgerlinehq/uk-eu-grants-monitor,storage"
+    }
+  ]
+}
