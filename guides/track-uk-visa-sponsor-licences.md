@@ -118,7 +118,7 @@ By default the Actor covers the workers register. To include the separate studen
 
 ## How much does it cost?
 
-Check the [Actor's Pricing tab](https://apify.com/ledgerlinehq/uk-visa-sponsor-register/pricing). At launch, Ledgerline's Actors are free to use, and the Apify account running them covers Apify platform usage. Any later paid pricing will be shown on that tab.
+Check the [Actor's Pricing tab](https://apify.com/ledgerlinehq/uk-visa-sponsor-register/pricing). This Actor uses pay-per-event pricing: $0.002 for each licensed sponsor row saved to the dataset in search mode; $0.008 for each added, removed or changed sponsor saved to the dataset in changes mode. Each Actor also charges an Actor start event of $0.00005 per GB of memory, with a minimum of one start event. Apify platform usage is included in these prices and is not charged separately to the user. Set a result limit and a maximum charge per run to control spending.
 
 ## Frequently asked questions
 

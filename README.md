@@ -122,7 +122,21 @@ Example prompts:
 - UK Tenders Scraper covers recent notices from Contracts Finder and Find a Tender. It does not cover every UK procurement portal; devolved portals such as Public Contracts Scotland and Sell2Wales are separate.
 - The visa sponsor Actor covers the worker register by default and can include the student sponsor register.
 - Technology detection uses public homepage content, response headers and DNS, and may not detect every technology.
-- Each Actor's Store page lists its current pricing. Runs use the Apify account whose token you provide. Set result limits before running large searches.
+- Runs use the Apify account whose token you provide. See Pricing below for the current charges.
+
+## Pricing
+
+Since 30 December 2026, these Actors have used pay-per-event pricing. The links lead to each Actor's Pricing tab, which shows the current prices.
+
+| Actor | Pay-per-event pricing (USD) |
+| --- | --- |
+| [UK Tenders Scraper](https://apify.com/ledgerlinehq/uk-public-contracts-intel/pricing) | Contract Notice Extracted: $0.005 per event |
+| [UK Visa Sponsor Register Scraper](https://apify.com/ledgerlinehq/uk-visa-sponsor-register/pricing) | Sponsor Record: $0.002 per event<br>Sponsor Change: $0.008 per event |
+| [UK Food Hygiene Ratings Scraper](https://apify.com/ledgerlinehq/uk-food-hygiene-leads/pricing) | Food Establishment Extracted: $0.003 per event |
+| [UK & EU Grants Scraper](https://apify.com/ledgerlinehq/uk-eu-grants-monitor/pricing) | Grant Opportunity: $0.005 per event<br>New Grant Opportunity: $0.010 per event |
+| [Tech Stack Detector](https://apify.com/ledgerlinehq/b2b-domain-intel-mcp/pricing) | Domain Enriched: $0.005 per event |
+
+Each Actor also charges an Actor start event of $0.00005 per GB of memory, with a minimum of one start event. Apify platform usage is included in these prices and is not charged separately to the user. Set a result limit and a maximum charge per run to control spending.
 
 ## Troubleshooting
 
